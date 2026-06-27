@@ -1,0 +1,49 @@
+{
+  "profile": { "name": "臻仔", "dob": "2025-01-29", "sex": "male" },
+  "measurements": [
+    { "id": "s_w0", "date": "2025-01-29", "metric": "weight", "value": 3.4 },
+    { "id": "s_w1", "date": "2025-04-29", "metric": "weight", "value": 6.6 },
+    { "id": "s_w2", "date": "2025-07-29", "metric": "weight", "value": 8.3 },
+    { "id": "s_w3", "date": "2025-10-29", "metric": "weight", "value": 9.4 },
+    { "id": "s_w4", "date": "2026-01-29", "metric": "weight", "value": 10.4 },
+    { "id": "s_w5", "date": "2026-06-15", "metric": "weight", "value": 11.5 },
+    { "id": "s_h0", "date": "2025-01-29", "metric": "height", "value": 50.2 },
+    { "id": "s_h1", "date": "2025-07-29", "metric": "height", "value": 68.5 },
+    { "id": "s_h2", "date": "2026-01-29", "metric": "height", "value": 77.5 },
+    { "id": "s_h3", "date": "2026-06-15", "metric": "height", "value": 83.8 },
+    { "id": "s_c0", "date": "2025-01-29", "metric": "head", "value": 34.8 },
+    { "id": "s_c1", "date": "2025-07-29", "metric": "head", "value": 44.1 },
+    { "id": "s_c2", "date": "2026-01-29", "metric": "head", "value": 46.8 },
+    { "id": "s_c3", "date": "2026-06-15", "metric": "head", "value": 48.6 }
+  ],
+  "milestones": {
+    "g_headup": { "achieved": true, "date": "2025-03-20" },
+    "s_smile": { "achieved": true, "date": "2025-03-10" },
+    "l_coo": { "achieved": true, "date": "2025-04-12" },
+    "f_grasp": { "achieved": true, "date": "2025-04-05" },
+    "g_rollover": { "achieved": true, "date": "2025-05-08" },
+    "f_reach": { "achieved": true, "date": "2025-05-02" },
+    "g_sit_alone": { "achieved": true, "date": "2025-08-20" },
+    "g_crawl": { "achieved": true, "date": "2025-09-15" },
+    "f_pincer": { "achieved": true, "date": "2025-09-25" },
+    "l_mama": { "achieved": true, "date": "2025-10-10" },
+    "g_pullstand": { "achieved": true, "date": "2025-10-20" },
+    "s_wave": { "achieved": true, "date": "2025-10-28" },
+    "g_walk": { "achieved": true, "date": "2025-12-18" },
+    "l_word1": { "achieved": true, "date": "2025-11-20" },
+    "s_point": { "achieved": true, "date": "2026-01-08" },
+    "l_words3": { "achieved": true, "date": "2026-02-15" },
+    "f_cup": { "achieved": true, "date": "2026-02-25" },
+    "s_imitate": { "achieved": true, "date": "2026-03-12" },
+    "l_followcmd": { "achieved": true, "date": "2026-04-02" }
+  },
+  "dailyLogs": [
+    { "id": "s_l1", "date": "2026-06-26", "time": "07:30", "type": "feed", "note": "早餐：燕麥糊 + 香蕉" },
+    { "id": "s_l2", "date": "2026-06-26", "time": "13:00", "type": "sleep", "note": "午睡 1.5 小時" },
+    { "id": "s_l3", "date": "2026-06-26", "time": "19:00", "type": "feed", "note": "奶 180ml" }
+  ],
+  "notes": [
+    { "id": "s_n1", "date": "2026-06-20", "text": "今日識自己將積木分顏色排好，好似好早就識分類，幾得意。", "tags": ["認知", "得意"] },
+    { "id": "s_n2", "date": "2026-06-10", "text": "開始會講兩個字組合，例如「要奶奶」、「抱抱」，語言發展快過預期。", "tags": ["語言"] }
+  ]
+}
